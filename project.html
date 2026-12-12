@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Calculator with History</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Calculator</h1>
+
+        <div class="calculator">
+
+            <!-- Calculator Display -->
+            <input type="text" id="display"
+                   value="0" readonly>
+
+            <!-- Calculator Buttons -->
+            <div class="buttons">
+
+                <button class="special" onclick="clearDisplay()">AC</button>
+                <button class="special" onclick="deleteNumber()">DEL</button>
+                <button class="operator" onclick="chooseOperator('%')">%</button>
+                <button class="operator" onclick="chooseOperator('/')">÷</button>
+
+                <button onclick="appendNumber('7')">7</button>
+                <button onclick="appendNumber('8')">8</button>
+                <button onclick="appendNumber('9')">9</button>
+                <button class="operator" onclick="chooseOperator('*')">×</button>
+
+                <button onclick="appendNumber('4')">4</button>
+                <button onclick="appendNumber('5')">5</button>
+                <button onclick="appendNumber('6')">6</button>
+                <button class="operator" onclick="chooseOperator('-')">−</button>
+
+                <button onclick="appendNumber('1')">1</button>
+                <button onclick="appendNumber('2')">2</button>
+                <button onclick="appendNumber('3')">3</button>
+                <button class="operator" onclick="chooseOperator('+')">+</button>
+
+                <button onclick="appendNumber('00')">00</button>
+                <button onclick="appendNumber('0')">0</button>
+                <button onclick="appendDecimal()">.</button>
+                <button class="equal" onclick="calculate()">=</button>
+
+            </div>
+        </div>
+
+        <!-- History Section -->
+        <div class="history">
+
+            <h2>Calculation History</h2>
+
+            <ul id="historyList">
+                <li>No calculations yet</li>
+            </ul>
+
+            <button class="clear-history"
+                    onclick="clearHistory()">
+                Clear History
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
